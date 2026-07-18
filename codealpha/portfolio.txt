@@ -1,0 +1,3 @@
+TSLA - 4 shares = 1000
+AAPL - 10 shares = 1800
+Total Investment = 2800
